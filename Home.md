@@ -1,5 +1,7 @@
 # FreeBSD Ports workshop wiki
 
+* [FreeBSD Porter's Handbook](https://www.freebsd.org/doc/en_US.ISO8859-1/books/porters-handbook/book.html)
+
 ## Cheat sheet
 
 Here are some handy commands you can use on provided FreeBSD machine:
