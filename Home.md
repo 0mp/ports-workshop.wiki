@@ -1,6 +1,7 @@
 # FreeBSD Ports workshop wiki
 
 * [FreeBSD Porter's Handbook](https://www.freebsd.org/doc/en_US.ISO8859-1/books/porters-handbook/book.html)
+* [List of tasks for first timers that was prepared for the workshop](https://wiki.freebsd.org/MateuszPiotrowski/Ports/Workshop) 
 
 ## Cheat sheet
 
