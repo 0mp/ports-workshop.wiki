@@ -2,6 +2,7 @@
 
 * [FreeBSD Porter's Handbook](https://www.freebsd.org/doc/en_US.ISO8859-1/books/porters-handbook/book.html)
 * [List of tasks for first timers that was prepared for the workshop](https://wiki.freebsd.org/MateuszPiotrowski/Ports/Workshop) 
+* [VBox Shared Folders on FreeBSD Guest Error Out ](https://github.com/hashicorp/vagrant/issues/8884)
 
 ## Cheat sheet
 
